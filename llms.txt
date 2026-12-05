@@ -1,0 +1,35 @@
+# PDF Merge
+
+> Merge PDFs, put pages in order, split or compress PDFs, turn photos into PDF and scan paper on your iPhone or iPad. Works offline, so your files stay on your device.
+
+PDF Merge is made by Warif Rishi (RiverFlow Apps), an independent iOS developer. Free to download. Premium unlocks unlimited merging, scanning, editing and sharing.
+
+- Download: https://apps.apple.com/app/apple-store/id1482731740?pt=117198018&ct=site-home&mt=8
+- Website: https://rishi420.github.io/pdf-merge/
+
+## Features
+
+- Merge: combine several PDFs into one file, then drag pages into the order you want.
+- Split: turn one PDF into several, by every page, every few pages or page ranges like 1-3, 5, 8-10. Or pull out, duplicate or remove single pages.
+- Compress: make big PDFs small enough to email or upload. Smaller keeps text selectable; Smallest gives the biggest saving.
+- Photos to PDF: turn photos and images into a PDF, and turn PDF pages back into images.
+- Scan: use the camera as a document scanner. Edges are found for you.
+- Fill, sign and mark up: fill in forms, add a signature, text, notes and drawings.
+- Private: works offline, and you can lock documents with a password.
+- Open files from anywhere: iCloud Drive, Google Drive, Dropbox and OneDrive.
+
+## Guides
+
+- [How to merge PDF files on iPhone](https://rishi420.github.io/pdf-merge/merge-pdf-on-iphone.html): Two ways to combine PDF files on iPhone or iPad: the free built-in Files app method, and how to merge PDFs with full control over page order using PDF Merge.
+- [How to turn photos into a PDF on iPhone](https://rishi420.github.io/pdf-merge/photos-to-pdf-on-iphone.html): Make one PDF from several photos on your iPhone: receipts, notes, homework or ID copies. A free built-in way, and a faster way with PDF Merge.
+- [How to scan a document to PDF on iPhone](https://rishi420.github.io/pdf-merge/scan-documents-to-pdf-on-iphone.html): Scan paper documents to PDF with your iPhone camera using the free Notes or Files app, and how to add scanned pages into an existing PDF with PDF Merge.
+- [How to split a PDF or extract pages on iPhone](https://rishi420.github.io/pdf-merge/split-pdf-on-iphone.html): Save only the pages you need from a PDF on your iPhone or iPad. A free built-in way using Print, and a quicker way to pull out or remove pages with PDF Merge.
+- [How to compress a PDF on iPhone](https://rishi420.github.io/pdf-merge/compress-pdf-on-iphone.html): Make a big PDF small enough to email or upload, right on your iPhone or iPad. No upload to a website.
+
+## Other apps by the same developer
+
+- [PDF Pencil](https://rishi420.github.io/pdf-pencil/): to fill out and sign PDF forms
+- [Reader](https://rishi420.github.io/reader/): to listen to PDFs and web pages
+- [Live Text Scanner](https://rishi420.github.io/live-text-scanner/): to scan text from images and paper
+- [Chore Wall](https://rishi420.github.io/chore-wall/): a chore chart and rewards app for kids
+- [Private Player](https://rishi420.github.io/private-player/): a private media player for Apple TV
